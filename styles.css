@@ -1,0 +1,134 @@
+.card-container {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 50px;
+  }
+  
+  .profile-card {
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.09);
+    padding: 24px 24px 16px 24px;
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .profile-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 14px;
+  }
+  
+  h2 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0 0 6px 0;
+    color: #31344B;
+    letter-spacing: -0.5px;
+  }
+  
+  .verified {
+    color: #24D55A;
+    font-size: 1rem;
+    vertical-align: middle;
+  }
+  
+  .role {
+    color: #707080;
+    font-size: 0.95rem;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  
+  .profile-info {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 4px;
+  }
+  
+  .profile-info span {
+    color: #707080;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+  }
+  
+  .follow-btn {
+    background: #f5f6fa;
+    border: none;
+    color: #31344B;
+    font-weight: 500;
+    border-radius: 12px;
+    padding: 6px 18px;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: background 0.2s;
+  }
+  
+  .follow-btn:hover {
+    background: #e1e5ed;
+  }
+  
+  /* Overlay effect for second card */
+  .overlay-card {
+    padding: 0;
+    background: none;
+  }
+  
+  .overlay-img {
+    width: 100%;
+    height: 375px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin: 0;
+    display: block;
+  }
+  
+  .overlay-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+    background: rgba(90, 65, 65, 0.38); /* semi-transparent dark overlay */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding-bottom: 92px;
+    color: #fff;
+    text-shadow: 0 1px 8px rgba(0,0,0,0.23);
+  }
+  
+  .overlay-content h2,
+  .overlay-content .role,
+  .overlay-content .profile-info {
+    color: #fff;
+  }
+  
+  .overlay-content .verified {
+    color: #24D55A;
+  }
+  
+  .overlay-content .profile-info span,
+  .overlay-content .profile-info {
+    color: #e1e1e1;
+  }
+  
+  .overlay-content .follow-btn {
+    background: rgb(255, 255, 255);
+    color: #222;
+    border: none;
+  }
+  
